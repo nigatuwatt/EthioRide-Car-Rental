@@ -1,0 +1,38 @@
+export const locations = [
+  {
+    id: 'loc-addis',
+    city: 'Addis Ababa',
+    state: 'Ethiopia',
+    hub: 'Bole International Airport & Downtown',
+    address: 'Bole Road, Addis Ababa, Ethiopia',
+    image: '/images/locations/new-york.svg',
+    availableCars: 42,
+  },
+  {
+    id: 'loc-bahir',
+    city: 'Bahir Dar',
+    state: 'Ethiopia',
+    hub: 'Bahir Dar Airport & Lake Tana',
+    address: 'Lake Tana Road, Bahir Dar, Ethiopia',
+    image: '/images/locations/miami.svg',
+    availableCars: 58,
+  },
+  {
+    id: 'loc-hawassa',
+    city: 'Hawassa',
+    state: 'Ethiopia',
+    hub: 'Hawassa City Center & Lake Hawassa',
+    address: 'Lake Hawassa Road, Hawassa, Ethiopia',
+    image: '/images/locations/los-angeles.svg',
+    availableCars: 64,
+  },
+  {
+    id: 'loc-dire',
+    city: 'Dire Dawa',
+    state: 'Ethiopia',
+    hub: 'Dire Dawa Airport & City Center',
+    address: 'Kezira Road, Dire Dawa, Ethiopia',
+    image: '/images/locations/miami.svg',
+    availableCars: 35,
+  },
+];

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" rx="24" fill="url(#bg)"/>
+  <circle cx="660" cy="90" r="140" fill="#ffffff" opacity="0.08"/>
+  <circle cx="120" cy="420" r="180" fill="#ffffff" opacity="0.06"/>
+  <ellipse cx="400" cy="355" rx="260" ry="24" fill="#020617" opacity="0.35"/>
+  <path d="M160 295c10-38 38-78 96-94l112-34c54-12 126-10 182 12l74 44c34 12 52 38 54 72v24c0 12-10 22-22 22H180c-14 0-24-10-24-22l4-24Z" fill="#f8fafc"/>
+  <path d="M262 214l96-26c48-10 104-8 148 10l46 28H248l14-12Z" fill="#0f172a" opacity="0.82"/>
+  <circle cx="255" cy="332" r="46" fill="#0f172a"/>
+  <circle cx="255" cy="332" r="24" fill="#94a3b8"/>
+  <circle cx="555" cy="332" r="46" fill="#0f172a"/>
+  <circle cx="555" cy="332" r="24" fill="#94a3b8"/>
+  <rect x="48" y="40" width="136" height="34" rx="17" fill="#ffffff" opacity="0.18"/>
+  <text x="116" y="62" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">EV SUV</text>
+  <text x="48" y="432" font-family="system-ui,sans-serif" font-size="26" font-weight="700" fill="#ffffff">Rivian R1S Adventure</text>
+</svg>
